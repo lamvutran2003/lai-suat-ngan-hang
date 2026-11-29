@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:47+07:00",
+ "generated_at": "2026-11-29T19:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-11-28T15:14+07:00",
-   "fetched_at": "2026-11-29T18:47+07:00",
+   "fetched_at": "2026-11-29T19:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -127,7 +127,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-11-28T08:37+07:00",
-   "fetched_at": "2026-11-29T18:47+07:00",
+   "fetched_at": "2026-11-29T19:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -183,11 +183,10 @@
    "code": "btmh",
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='baotinmanhhai.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='baotinmanhhai.vn', port=443) at 0x75191a1ab830>, 'Connection to baotinmanhhai.vn timed out. (connect timeout=30)'))",
-   "stale": true,
+   "status": "ok",
+   "stale": false,
    "updated": "2026-11-28T18:22+07:00",
-   "fetched_at": "2026-11-29T18:01+07:00",
+   "fetched_at": "2026-11-29T19:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
@@ -217,10 +216,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3650.0,
+  "usd_oz": 3668.5,
   "usd_vnd": 26030.0,
-  "vnd_luong": 114548488,
-  "updated": "2026-11-29T11:49:28Z",
+  "vnd_luong": 115129077,
+  "updated": "2026-11-29T12:47:28Z",
   "fx_updated": "2026-11-28T23:00:00+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
