@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:47+07:00",
+ "generated_at": "2026-12-04T12:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-04T09:01+07:00",
-   "fetched_at": "2026-12-04T11:47+07:00",
+   "fetched_at": "2026-12-04T12:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,31 +126,31 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-04T11:40+07:00",
-   "fetched_at": "2026-12-04T11:47+07:00",
+   "updated": "2026-12-04T12:44+07:00",
+   "fetched_at": "2026-12-04T12:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 131700000,
+     "buy": 131500000,
      "sell": 137500000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn tròn Phú Quý 999.9",
-     "buy": 131700000,
-     "sell": 135700000,
+     "buy": 131500000,
+     "sell": 135500000,
      "kind": "ring"
     },
     {
      "name": "Phú Quý 1 Lượng 999.9",
-     "buy": 131700000,
-     "sell": 135700000,
+     "buy": 131500000,
+     "sell": 135500000,
      "kind": null
     },
     {
      "name": "Phú quý 1 lượng 99.9",
-     "buy": 131600000,
-     "sell": 135600000,
+     "buy": 131400000,
+     "sell": 135400000,
      "kind": null
     },
     {
@@ -186,7 +186,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-04T11:29+07:00",
-   "fetched_at": "2026-12-04T11:47+07:00",
+   "fetched_at": "2026-12-04T12:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
@@ -216,10 +216,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3685.24,
+  "usd_oz": 3650.15,
   "usd_vnd": 26350.0,
-  "vnd_luong": 117076229,
-  "updated": "2026-12-04T04:47:14Z",
+  "vnd_luong": 115961453,
+  "updated": "2026-12-04T05:47:14Z",
   "fx_updated": "2026-12-04T10:57:30+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
