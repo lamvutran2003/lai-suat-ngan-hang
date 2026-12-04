@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:47+07:00",
+ "generated_at": "2026-12-04T11:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-04T09:01+07:00",
-   "fetched_at": "2026-12-04T10:47+07:00",
+   "fetched_at": "2026-12-04T11:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,8 +126,8 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-04T10:46+07:00",
-   "fetched_at": "2026-12-04T10:47+07:00",
+   "updated": "2026-12-04T11:40+07:00",
+   "fetched_at": "2026-12-04T11:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -185,42 +185,42 @@
    "source_url": "https://baotinmanhhai.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-04T10:32+07:00",
-   "fetched_at": "2026-12-04T10:47+07:00",
+   "updated": "2026-12-04T11:29+07:00",
+   "fetched_at": "2026-12-04T11:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
-     "buy": 136200000,
-     "sell": 141200000,
+     "buy": 135900000,
+     "sell": 140900000,
      "kind": null
     },
     {
      "name": "Kim Gia Bảo 24K",
-     "buy": 131200000,
-     "sell": 136200000,
+     "buy": 130900000,
+     "sell": 135900000,
      "kind": "ring"
     },
     {
      "name": "Vàng trang sức 24K (999.9)",
-     "buy": 130200000,
-     "sell": 135200000,
+     "buy": 129900000,
+     "sell": 134900000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng trang sức 24K 999",
-     "buy": 130100000,
-     "sell": 135100000,
+     "buy": 129800000,
+     "sell": 134800000,
      "kind": null
     }
    ]
   }
  ],
  "world": {
-  "usd_oz": 3694.47,
-  "usd_vnd": 26400.0,
-  "vnd_luong": 117592168,
-  "updated": "2026-12-04T03:47:14Z",
-  "fx_updated": "2026-12-04T10:29:13+07:00",
+  "usd_oz": 3685.24,
+  "usd_vnd": 26350.0,
+  "vnd_luong": 117076229,
+  "updated": "2026-12-04T04:47:14Z",
+  "fx_updated": "2026-12-04T10:57:30+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
   "stale": false
