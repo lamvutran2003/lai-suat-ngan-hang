@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:34+07:00",
+ "generated_at": "2026-12-04T14:48+07:00",
  "banks": [
   {
    "code": "vcb",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-04",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 16
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 29
   },
   {
@@ -28,7 +28,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 16
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 37
   },
   {
@@ -48,7 +48,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 12
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 102
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-06",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 72
   },
   {
@@ -78,7 +78,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-30",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 171
   },
   {
@@ -88,7 +88,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 42
   },
   {
@@ -98,18 +98,17 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 17
   },
   {
    "code": "nab",
    "name": "Nam A Bank",
    "source_url": "https://www.namabank.com.vn/lai-suat",
-   "status": "error",
-   "error": "ParseError: Nam A Bank: expected online and counter pages, found ['counter']",
-   "stale": true,
-   "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T09:17+07:00",
+   "status": "ok",
+   "stale": false,
+   "as_of": "2026-12-02",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 54
   },
   {
@@ -119,7 +118,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-03",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 34
   },
   {
@@ -129,7 +128,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 37
   },
   {
@@ -139,7 +138,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 48
   },
   {
@@ -149,7 +148,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 34
   },
   {
@@ -159,7 +158,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -173,7 +172,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 33,
    "manual": true,
    "checked_at": "2026-11-16",
@@ -191,7 +190,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 17,
    "manual": true,
    "checked_at": "2026-11-20",
@@ -205,7 +204,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-31",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 29,
    "manual": true,
    "checked_at": "2026-11-05",
@@ -219,7 +218,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-20",
@@ -233,7 +232,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 76,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -247,7 +246,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 14,
    "manual": true,
    "checked_at": "2026-11-18",
@@ -265,7 +264,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -279,7 +278,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 38,
    "manual": true,
    "checked_at": "2026-11-16",
@@ -297,7 +296,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-24",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 28,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -311,7 +310,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-23",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 32,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -325,7 +324,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 51,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -339,7 +338,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 85,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -353,7 +352,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 96,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -367,7 +366,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-04T14:34+07:00",
+   "fetched_at": "2026-12-04T14:48+07:00",
    "count": 16,
    "manual": true,
    "checked_at": "2026-11-20",
@@ -380,16 +379,13 @@
    "source_url": "https://www.vpbank.com.vn/tai-lieu-bieu-mau?path=%2Ftai-lieu-bieu-mau%2Flai-suat-huy-dong%2Fkhach-hang-ca-nhan%2F2026&category=%2Ftai-lieu-bieu-mau%2Flai-suat-huy-dong",
    "status": "ok",
    "stale": false,
-   "as_of": "2026-11-14",
-   "fetched_at": "2026-12-04T14:34+07:00",
-   "count": 68,
+   "as_of": "2026-11-26",
+   "fetched_at": "2026-12-04T14:48+07:00",
+   "count": 34,
    "manual": true,
-   "checked_at": "2026-11-16",
-   "document_url": "https://www.vpbank.com.vn/-/media/vpbank-latest/tai-lieu-bieu-mau/lai-suat-huy-dong/khcn/2026/2.-20261114-Phu-luc-BLS-niem-yet.pdf",
-   "product": "Tiết kiệm thường / tiền gửi có kỳ hạn, lĩnh lãi cuối kỳ",
-   "update_needed": true,
-   "latest_document": "https://www.vpbank.com.vn/-/media/vpbank-latest/tai-lieu-bieu-mau/lai-suat-huy-dong/khcn/2026/2.-20261126-Phu-luc-BLS-niem-yet.pdf",
-   "update_reason": "VPBank published a new rate sheet: https://www.vpbank.com.vn/-/media/vpbank-latest/tai-lieu-bieu-mau/lai-suat-huy-dong/khcn/2026/2.-20261126-Phu-luc-BLS-niem-yet.pdf"
+   "checked_at": "2026-12-04",
+   "document_url": "https://www.vpbank.com.vn/-/media/vpbank-latest/tai-lieu-bieu-mau/lai-suat-huy-dong/khcn/2026/2.-20261126-Phu-luc-BLS-niem-yet.pdf",
+   "product": "Tiết kiệm thường / tiền gửi có kỳ hạn, lĩnh lãi cuối kỳ"
   }
  ],
  "rates": [
@@ -13782,176 +13778,6 @@
    "rate": 4.45,
    "product": "",
    "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 2,
-   "rate": 4.45,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 3,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 4,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 5,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 6,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 7,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 8,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 9,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 10,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 11,
-   "rate": 6.3,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 12,
-   "rate": 6.4,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 13,
-   "rate": 6.4,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 15,
-   "rate": 6.5,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 18,
-   "rate": 6.5,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 24,
-   "rate": 6.7,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 36,
-   "rate": 5.8,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "counter",
-   "term_months": 1,
-   "rate": 4.45,
-   "product": "",
-   "min_amount": 10000000000,
    "max_amount": null,
    "notes": []
   },
@@ -13961,7 +13787,7 @@
    "term_months": 2,
    "rate": 4.45,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -13971,7 +13797,7 @@
    "term_months": 3,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -13981,7 +13807,7 @@
    "term_months": 4,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -13991,7 +13817,7 @@
    "term_months": 5,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -13999,9 +13825,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 6,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14009,9 +13835,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 7,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14019,9 +13845,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 8,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14029,9 +13855,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 9,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14039,9 +13865,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 10,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14049,9 +13875,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 11,
-   "rate": 6.4,
+   "rate": 6.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14059,9 +13885,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 12,
-   "rate": 6.5,
+   "rate": 6.4,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14069,9 +13895,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 13,
-   "rate": 6.5,
+   "rate": 6.4,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14079,9 +13905,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 15,
-   "rate": 6.5,
+   "rate": 6.4,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14089,9 +13915,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 18,
-   "rate": 6.5,
+   "rate": 6.4,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14099,9 +13925,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 24,
-   "rate": 6.7,
+   "rate": 6.4,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14109,9 +13935,9 @@
    "bank": "vpb",
    "channel": "counter",
    "term_months": 36,
-   "rate": 5.8,
+   "rate": 5.3,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14122,176 +13948,6 @@
    "rate": 4.65,
    "product": "",
    "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 2,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 3,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 4,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 5,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 6,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 7,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 8,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 9,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 10,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 11,
-   "rate": 6.6,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 12,
-   "rate": 6.7,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 13,
-   "rate": 6.7,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 15,
-   "rate": 7.1,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 18,
-   "rate": 7.1,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 24,
-   "rate": 6.9,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 36,
-   "rate": 6.0,
-   "product": "",
-   "min_amount": 0,
-   "max_amount": 10000000000,
-   "notes": []
-  },
-  {
-   "bank": "vpb",
-   "channel": "online",
-   "term_months": 1,
-   "rate": 4.65,
-   "product": "",
-   "min_amount": 10000000000,
    "max_amount": null,
    "notes": []
   },
@@ -14301,7 +13957,7 @@
    "term_months": 2,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14311,7 +13967,7 @@
    "term_months": 3,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14321,7 +13977,7 @@
    "term_months": 4,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14331,7 +13987,7 @@
    "term_months": 5,
    "rate": 4.65,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14339,9 +13995,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 6,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14349,9 +14005,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 7,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14359,9 +14015,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 8,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14369,9 +14025,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 9,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14379,9 +14035,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 10,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14389,9 +14045,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 11,
-   "rate": 6.8,
+   "rate": 6.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14399,9 +14055,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 12,
-   "rate": 6.9,
+   "rate": 6.6,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14409,9 +14065,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 13,
-   "rate": 6.9,
+   "rate": 6.6,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14421,7 +14077,7 @@
    "term_months": 15,
    "rate": 7.1,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14431,7 +14087,7 @@
    "term_months": 18,
    "rate": 7.1,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14439,9 +14095,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 24,
-   "rate": 6.9,
+   "rate": 6.6,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   },
@@ -14449,9 +14105,9 @@
    "bank": "vpb",
    "channel": "online",
    "term_months": 36,
-   "rate": 6.0,
+   "rate": 5.5,
    "product": "",
-   "min_amount": 10000000000,
+   "min_amount": 0,
    "max_amount": null,
    "notes": []
   }
