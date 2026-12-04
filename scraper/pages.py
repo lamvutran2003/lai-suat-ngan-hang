@@ -273,25 +273,54 @@ def bank_page(data, changes, b, generated: datetime, aff: dict | None = None):
     top_txt = (f"Lãi suất tiết kiệm {name} cao nhất hiện là {fmt(top['rate'])}%/năm, kỳ hạn {top['term_months']} tháng "
                f"({CH[top['channel']].lower()}{top_band}).")
     tname = bank_title_name(code, name)
-    title = f"Lãi suất {tname} hôm nay {date_vn} | Tiết Kiệm Đâu?"
+    title = f"Lãi suất tiết kiệm {name} hôm nay {date_vn} | Tiết Kiệm Đâu?"
     chans = {r["channel"] for r in rates}
     ch_txt = "online và tại quầy" if len(chans) == 2 else CH[chans.pop()].lower()
     desc = f"{top_txt} Bảng lãi suất {name} {ch_txt} theo kỳ hạn và số tiền, cập nhật mỗi ngày."
     body = f'''<section class="page gutter"><div class="wrap stack">
 {crumbs(("Ngân hàng", None), (name, None))}
 <div class="bank-head">{logo_img(code, 48).replace('class="bl"', 'class="bl big"')}
-<div><h1>Lãi suất {E(tname)} hôm nay</h1><p class="lede">{E(top_txt)} Cập nhật ngày {date_vn}.</p></div></div>
+<div><h1>Lãi suất tiết kiệm {E(tname)} hôm nay</h1><p class="lede">{E(top_txt)} Cập nhật ngày {date_vn}.</p></div></div>
 <p class="srcline">{as_of_line(b, generated)}</p>
 <div class="tiles">{tiles_html}</div>
 {aff_box(aff)}
 {"".join(sections)}
 <section class="block"><h2>Thay đổi lãi suất {E(name)} gần đây</h2>{recent_changes(rates, changes)}</section>
+{compare_block(data, code, name, others)}
 <section class="block"><h2>Câu hỏi thường gặp</h2>{qa_html}</section>
 <p class="sub">Lãi suất dành cho khách hàng cá nhân thông thường, chưa gồm ưu đãi riêng. Mũi tên ▲ ▼ cho biết mức lãi đã thay đổi trong 30 ngày gần nhất.
 Hãy xác nhận với {E(name)} trước khi gửi tiền. <a href="/#tinh-lai">Tính tiền lãi cho số tiền của bạn</a>.</p>
 {browse_links(data, current_bank=code)}
 </div></section>'''
     return f"ngan-hang/{SLUG[code]}", title, desc, body
+
+
+def compare_block(data, code, name, others) -> str:
+    """12-month rate of this bank next to the leader and the banks ranked just above and below it."""
+    ranked = sorted(((best_any(data, o["code"], 12), o) for o in others if best_any(data, o["code"], 12)),
+                    key=lambda x: (-x[0][0], x[1]["name"]))
+    pos = next((i for i, (_, o) in enumerate(ranked) if o["code"] == code), None)
+    if pos is None or len(ranked) < 4:
+        return ""
+    lo, hi = max(0, pos - 2), min(len(ranked), pos + 3)
+    lo, hi = (0, min(len(ranked), 5)) if pos < 2 else ((max(0, len(ranked) - 5), len(ranked)) if pos > len(ranked) - 3 else (lo, hi))
+    picks = list(range(lo, hi))
+    if 0 not in picks:
+        picks = [0] + picks
+    rows = []
+    for i in picks:
+        (rate, ch), o = ranked[i]
+        here = o["code"] == code
+        link = E(o["name"]) if here else f'<a href="/ngan-hang/{SLUG[o["code"]]}/" title="Lãi suất tiết kiệm {E(o["name"])}">{E(o["name"])}</a>'
+        rows.append(f'<tr{" class=\"here\"" if here else ""}><th scope="row"><span class="rk">{1 + sum(1 for (r2, _), _o in ranked if r2 > rate)}</span>{logo_img(o["code"])}{link}</th>'
+                    f'<td class="r{" best" if i == 0 else ""}"><span class="v">{fmt(rate)}</span><span class="ch">{CH[ch].lower()}</span></td></tr>')
+        if i == 0 and picks[1:2] and picks[1] > 1:
+            rows.append('<tr class="gap"><td colspan="2">…</td></tr>')
+    return (f'<section class="block"><h2>So sánh {E(name)} với ngân hàng khác</h2>'
+            f'<p class="sub">Lãi suất cao nhất kỳ hạn 12 tháng khi gửi 100 triệu, xếp theo thứ hạng trong {len(ranked)} ngân hàng. '
+            f'<a href="/ky-han/12-thang/">Xem đủ bảng 12 tháng →</a></p>'
+            f'<div class="card"><div class="scroll"><table class="rates cmp"><thead><tr><th scope="col">Ngân hàng</th>'
+            f'<th scope="col">12 tháng</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div></div></section>')
 
 
 # ---------------------------------------------------------------- term page

@@ -396,3 +396,9 @@ table.compare thead th{background:var(--surface);font-weight:600}
 table.compare tbody th{font-weight:600;width:24%}
 @media (max-width:480px){table.compare{font-size:14px}table.compare th,table.compare td{padding:8px 6px}}
 .tier.old{color:var(--red);border-color:color-mix(in srgb,var(--red) 40%,transparent)}
+/* bank page: compare with nearby banks */
+table.cmp tr.here th,table.cmp tr.here td{background:var(--brand-soft,rgba(234,88,12,.08));font-weight:600}
+.rates.cmp{min-width:0}
+.rates.cmp tr.gap td{color:var(--muted);text-align:center;padding:2px 0}
+.rates.cmp .ch{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+table.cmp th a{font-weight:500}
