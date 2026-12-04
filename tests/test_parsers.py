@@ -178,3 +178,14 @@ def test_pvcombank_two_pdfs_dai_chung_column():
     assert r[("counter", 12, 0)] == 4.8 and r[("counter", 13, 0)] == 5.0   # the (*) rows, not the 2.000-tỷ 10%
     assert r[("online", 36, 0)] == 5.8
     assert ("counter", 48, 0) not in r and ("online", 60, 0) not in r      # only instalment products go that long
+
+
+def test_nam_a_bank_online_label_without_date():
+    # 12/2026: the online page became "Biểu lãi suất Tiết kiệm trực tuyến (Online) (%/năm)", with the date only on the page
+    import json
+    import re
+    label = json.loads((FX / "nab-2026-12.json").read_text(encoding="utf-8"))["online"]["label"]
+    assert label.lower().startswith("biểu") and not re.search(r"\d{2}/\d{2}/\d{4}", label)
+    r, as_of = rates_of(nab, "nab-2026-12.json")
+    assert as_of == "2026-12-02"                              # newest of the two pages, read from the online page itself
+    assert r[("online", 12, 0)] == 6.1 and r[("online", 13, 0)] == 6.2 and r[("counter", 12, 0)] == 5.7

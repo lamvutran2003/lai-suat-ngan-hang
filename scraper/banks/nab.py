@@ -2,6 +2,8 @@
 
 Index: /lai-suat has a hidden <select class="news-list" id="259"> (personal customers) whose options
 name the current pages, e.g. "Lãi suất Tiết kiệm Trực tuyến (Online) (%/năm) (Hiệu lực ngày 20/10/2026)".
+Labels change wording ("Biểu lãi suất Tiết kiệm trực tuyến (Online) (%/năm)" from 12/2026, with no date):
+we match the phrase anywhere in the label, and when the label has no date we read "Áp dụng từ ngày …" on the page.
 """
 import json
 import re
@@ -24,7 +26,7 @@ def pages(index_html: str) -> dict:
     for opt in sel.find_all("option"):
         label = clean(opt.get_text(" "))
         for ch, start in PAGES.items():
-            if label.lower().startswith(start) and ch not in out:
+            if start in label.lower() and ch not in out:
                 out[ch] = (label, opt.get("data-news-href"))
     if set(out) != set(PAGES):
         raise ParseError(f"Nam A Bank: expected online and counter pages, found {sorted(out)}")
@@ -50,7 +52,8 @@ def parse(raw: str):
     data = json.loads(raw)
     rates, dates = [], []
     for ch, page in data.items():
-        m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", page["label"])
+        m = (re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", page["label"])
+             or re.search(r"(?:Áp dụng|Hiệu lực)[^0-9]{0,20}(\d{1,2})/(\d{1,2})/(\d{4})", clean(soup(page["html"]).get_text(" ")), re.I))
         if m:
             dates.append(f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}")
         table = next((t for t in soup(page["html"]).find_all("table") if "cuối kỳ" in t.get_text().lower()), None)
