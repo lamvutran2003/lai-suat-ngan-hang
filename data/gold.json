@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:47+07:00",
+ "generated_at": "2026-12-07T16:20+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-07T13:09+07:00",
-   "fetched_at": "2026-12-07T15:47+07:00",
+   "fetched_at": "2026-12-07T16:20+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,8 +126,8 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-07T15:43+07:00",
-   "fetched_at": "2026-12-07T15:47+07:00",
+   "updated": "2026-12-07T16:17+07:00",
+   "fetched_at": "2026-12-07T16:20+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -186,7 +186,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-07T15:36+07:00",
-   "fetched_at": "2026-12-07T15:47+07:00",
+   "fetched_at": "2026-12-07T16:20+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
@@ -216,10 +216,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3792.52,
+  "usd_oz": 3791.65,
   "usd_vnd": 26180.0,
-  "vnd_luong": 119707085,
-  "updated": "2026-12-07T08:47:20Z",
+  "vnd_luong": 119679620,
+  "updated": "2026-12-07T09:20:20Z",
   "fx_updated": "2026-12-07T14:14:07+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
