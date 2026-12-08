@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:47+07:00",
+ "generated_at": "2026-12-08T10:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -7,13 +7,13 @@
    "source_url": "https://www.pnj.com.vn/site/gia-vang",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-08T08:40+07:00",
-   "fetched_at": "2026-12-08T09:47+07:00",
+   "updated": "2026-12-08T09:51+07:00",
+   "fetched_at": "2026-12-08T10:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
-     "buy": 133000000,
-     "sell": 137000000,
+     "buy": 132500000,
+     "sell": 136500000,
      "kind": "sjc"
     },
     {
@@ -126,8 +126,8 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-08T09:47+07:00",
-   "fetched_at": "2026-12-08T09:47+07:00",
+   "updated": "2026-12-08T10:41+07:00",
+   "fetched_at": "2026-12-08T10:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -185,41 +185,41 @@
    "source_url": "https://baotinmanhhai.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-08T09:11+07:00",
-   "fetched_at": "2026-12-08T09:47+07:00",
+   "updated": "2026-12-08T10:29+07:00",
+   "fetched_at": "2026-12-08T10:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
-     "buy": 138500000,
-     "sell": 142500000,
+     "buy": 138600000,
+     "sell": 142200000,
      "kind": null
     },
     {
      "name": "Kim Gia Bảo 24K",
-     "buy": 133500000,
-     "sell": 137500000,
+     "buy": 133600000,
+     "sell": 137200000,
      "kind": "ring"
     },
     {
      "name": "Vàng trang sức 24K (999.9)",
-     "buy": 131500000,
-     "sell": 136500000,
+     "buy": 131200000,
+     "sell": 136200000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng trang sức 24K 999",
-     "buy": 131400000,
-     "sell": 136400000,
+     "buy": 131100000,
+     "sell": 136100000,
      "kind": null
     }
    ]
   }
  ],
  "world": {
-  "usd_oz": 3789.12,
+  "usd_oz": 3787.14,
   "usd_vnd": 26200.0,
-  "vnd_luong": 119691137,
-  "updated": "2026-12-08T02:47:24Z",
+  "vnd_luong": 119628586,
+  "updated": "2026-12-08T03:47:24Z",
   "fx_updated": "2026-12-08T09:23:17+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
