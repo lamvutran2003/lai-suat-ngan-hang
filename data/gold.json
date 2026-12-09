@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:20+07:00",
+ "generated_at": "2026-12-09T16:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-09T14:58+07:00",
-   "fetched_at": "2026-12-09T16:20+07:00",
+   "fetched_at": "2026-12-09T16:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,8 +126,8 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-09T16:14+07:00",
-   "fetched_at": "2026-12-09T16:20+07:00",
+   "updated": "2026-12-09T16:30+07:00",
+   "fetched_at": "2026-12-09T16:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -185,41 +185,41 @@
    "source_url": "https://baotinmanhhai.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-09T09:06+07:00",
-   "fetched_at": "2026-12-09T16:20+07:00",
+   "updated": "2026-12-09T16:25+07:00",
+   "fetched_at": "2026-12-09T16:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
-     "buy": 137000000,
-     "sell": 141000000,
+     "buy": 137500000,
+     "sell": 141500000,
      "kind": null
     },
     {
      "name": "Kim Gia Bảo 24K",
-     "buy": 132000000,
-     "sell": 136000000,
+     "buy": 132500000,
+     "sell": 136500000,
      "kind": "ring"
     },
     {
      "name": "Vàng trang sức 24K (999.9)",
-     "buy": 130000000,
-     "sell": 135000000,
+     "buy": 130500000,
+     "sell": 135500000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng trang sức 24K 999",
-     "buy": 129900000,
-     "sell": 134900000,
+     "buy": 130400000,
+     "sell": 135400000,
      "kind": null
     }
    ]
   }
  ],
  "world": {
-  "usd_oz": 3781.52,
+  "usd_oz": 3780.09,
   "usd_vnd": 26140.0,
-  "vnd_luong": 119177513,
-  "updated": "2026-12-09T09:20:05Z",
+  "vnd_luong": 119132447,
+  "updated": "2026-12-09T09:47:05Z",
   "fx_updated": "2026-12-09T15:27:59+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
