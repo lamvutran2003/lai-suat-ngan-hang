@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:47+07:00",
+ "generated_at": "2026-12-10T20:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-10T13:51+07:00",
-   "fetched_at": "2026-12-10T19:47+07:00",
+   "fetched_at": "2026-12-10T20:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -127,7 +127,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-10T18:26+07:00",
-   "fetched_at": "2026-12-10T19:47+07:00",
+   "fetched_at": "2026-12-10T20:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -186,7 +186,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-10T14:40+07:00",
-   "fetched_at": "2026-12-10T19:47+07:00",
+   "fetched_at": "2026-12-10T20:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
