@@ -1,10 +1,10 @@
 {
   "name": "Eximbank",
   "source_url": "https://eximbank.com.vn/lai-suat-tiet-kiem",
-  "document_url": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2031102026.pdf",
-  "watch": "TB LSHD VND KHBL hieu luc tu ngay 31102026.pdf",
-  "as_of": "2026-10-31",
-  "checked_at": "2026-11-05",
+  "document_url": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2010122026.pdf",
+  "watch": "TB LSHD VND KHBL hieu luc tu ngay 10122026.pdf",
+  "as_of": "2026-12-10",
+  "checked_at": "2026-12-12",
   "product": "Tại quầy: Tiết kiệm, tiền gửi cá nhân (mục A.1). Online: Tiền gửi Online trên EDigi, ngày thường thứ 2–6, khách hàng chưa phân hạng (mục A.6; cuối tuần lãi cao hơn).",
   "counter": [
     {
@@ -21,11 +21,11 @@
         "10": 4.2,
         "11": 4.2,
         "12": 4.5,
-        "15": 5.0,
-        "18": 5.0,
-        "24": 5.0,
-        "36": 5.0,
-        "60": 5.0
+        "15": 4.5,
+        "18": 4.5,
+        "24": 4.5,
+        "36": 4.5,
+        "60": 4.5
       }
     }
   ],
@@ -40,10 +40,10 @@
         "6": 4.4,
         "9": 4.4,
         "12": 4.7,
-        "15": 5.2,
-        "18": 5.2,
-        "24": 5.2,
-        "36": 5.2
+        "15": 4.7,
+        "18": 4.7,
+        "24": 4.7,
+        "36": 4.7
       }
     }
   ]
