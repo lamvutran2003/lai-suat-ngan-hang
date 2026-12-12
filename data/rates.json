@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:17+07:00",
+ "generated_at": "2026-12-12T18:53+07:00",
  "banks": [
   {
    "code": "vcb",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-12",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 16
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 29
   },
   {
@@ -28,7 +28,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 16
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 37
   },
   {
@@ -48,7 +48,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 12
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 102
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-06",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 72
   },
   {
@@ -78,7 +78,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-03",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 171
   },
   {
@@ -88,7 +88,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-19",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 42
   },
   {
@@ -98,7 +98,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 17
   },
   {
@@ -108,7 +108,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 54
   },
   {
@@ -118,7 +118,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-03",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34
   },
   {
@@ -128,7 +128,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-12",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 37
   },
   {
@@ -136,7 +136,7 @@
    "name": "VietBank",
    "source_url": "https://www.vietbank.com.vn/lai-suat",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x78ce2026bf80>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x70fd7fe63f50>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
    "stale": true,
    "as_of": "2026-10-19",
    "fetched_at": "2026-12-12T09:34+07:00",
@@ -146,11 +146,10 @@
    "code": "pvcb",
    "name": "PVcomBank",
    "source_url": "https://www.pvcombank.com.vn/bieu-lai-suat",
-   "status": "error",
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.pvcombank.com.vn', port=443): Max retries exceeded with url: /static/BieuPhi/GD_Tai_quay_Tien_gui_tiet_kiem_VND.pdf (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.pvcombank.com.vn', port=443): Read timed out. (read timeout=60)\"))",
-   "stale": true,
+   "status": "ok",
+   "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T09:34+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34
   },
   {
@@ -160,7 +159,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -177,10 +176,10 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 33,
    "manual": true,
-   "checked_at": "2026-12-04",
+   "checked_at": "2026-12-12",
    "document_url": "https://bvbank.net.vn/wp-content/uploads/2026/10/Bieu-LSNY_Web_19.10.2026.pdf",
    "product": "Tại quầy: Tiền gửi, tiết kiệm thông thường (mục V). Online: Tiền gửi trực tuyến (mục I). Lĩnh lãi cuối kỳ.",
    "watch_error": "ParseError: no rate-sheet PDF matching '(https://bvbank\\\\.net\\\\.vn/wp-content/uploads/\\\\d{4}/\\\\d{2}/Bieu-LSNY[^\\\\\"\\']*?\\\\.pdf)' on https://bvbank.net.vn/"
@@ -192,7 +191,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 17,
    "manual": true,
    "checked_at": "2026-11-20",
@@ -208,16 +207,13 @@
    "source_url": "https://eximbank.com.vn/lai-suat-tiet-kiem",
    "status": "ok",
    "stale": false,
-   "as_of": "2026-10-31",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "as_of": "2026-12-10",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 29,
    "manual": true,
-   "checked_at": "2026-11-05",
-   "document_url": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2031102026.pdf",
-   "product": "Tại quầy: Tiết kiệm, tiền gửi cá nhân (mục A.1). Online: Tiền gửi Online trên EDigi, ngày thường thứ 2–6, khách hàng chưa phân hạng (mục A.6; cuối tuần lãi cao hơn).",
-   "update_needed": true,
-   "latest_document": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2010122026.pdf",
-   "update_reason": "Eximbank published a new rate sheet: https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2010122026.pdf"
+   "checked_at": "2026-12-12",
+   "document_url": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2010122026.pdf",
+   "product": "Tại quầy: Tiết kiệm, tiền gửi cá nhân (mục A.1). Online: Tiền gửi Online trên EDigi, ngày thường thứ 2–6, khách hàng chưa phân hạng (mục A.6; cuối tuần lãi cao hơn)."
   },
   {
    "code": "hdb",
@@ -226,7 +222,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-20",
@@ -243,7 +239,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 76,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -260,7 +256,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 14,
    "manual": true,
    "checked_at": "2026-12-04",
@@ -275,7 +271,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -289,7 +285,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 38,
    "manual": true,
    "checked_at": "2026-12-04",
@@ -304,7 +300,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-24",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 28,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -321,15 +317,12 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-23",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 32,
    "manual": true,
-   "checked_at": "2026-11-24",
+   "checked_at": "2026-12-12",
    "document_url": "https://www.saigonbank.com.vn/vi/truy-cap-nhanh/lai-suat",
-   "product": "Lãi cuối kỳ. Tại quầy: Tiền gởi tiết kiệm bằng VND của cá nhân; online: Tiền gửi tiết kiệm online bằng VND. Biểu hiệu lực 23/10/2026.",
-   "update_needed": true,
-   "latest_document": "https://www.saigonbank.com.vn/vi/truy-cap-nhanh/lai-suat",
-   "update_reason": "Saigonbank was last checked 24/11/2026; please re-check its rate sheet"
+   "product": "Lãi cuối kỳ. Tại quầy: Tiền gởi tiết kiệm bằng VND của cá nhân; online: Tiền gửi tiết kiệm online bằng VND. Biểu hiệu lực 23/10/2026."
   },
   {
    "code": "shb",
@@ -338,15 +331,12 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 51,
    "manual": true,
-   "checked_at": "2026-11-24",
-   "document_url": "https://www.shb.com.vn/wp-content/uploads/2023/02/01.-BIEU-LS-HDV-VND-KHCN-Thang-10.pdf",
-   "product": "Lãi cuối kỳ. Tại quầy: Tiết kiệm bậc thang / Hợp đồng tiền gửi (mục 1). Online: Tiền gửi tiết kiệm online (mục 4). Biểu hiệu lực 20/10/2026.",
-   "update_needed": true,
-   "latest_document": "https://www.shb.com.vn/category/lien-ket-nhanh/lai-suat/",
-   "update_reason": "SHB was last checked 24/11/2026; please re-check its rate sheet"
+   "checked_at": "2026-12-12",
+   "document_url": "https://www.shb.com.vn/wp-content/uploads/2023/02/01.-BIEU-LS-HDV-VND-KHCN-Thang-12.pdf",
+   "product": "Lãi cuối kỳ. Tại quầy: Tiết kiệm bậc thang / Hợp đồng tiền gửi (mục 1). Online: Tiền gửi tiết kiệm online (mục 4). Biểu hiệu lực 20/10/2026."
   },
   {
    "code": "ssb",
@@ -355,7 +345,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 85,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -372,7 +362,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 96,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -389,15 +379,12 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 16,
    "manual": true,
-   "checked_at": "2026-11-20",
+   "checked_at": "2026-12-12",
    "document_url": "https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/lai-suat-khcn?type=bang-lai-suat",
-   "product": "Tiết kiệm có kỳ hạn, lĩnh lãi cuối kỳ, khách hàng cá nhân (tại quầy). Biểu lãi suất giảm từ đầu tháng 11/2026.",
-   "update_needed": true,
-   "latest_document": "https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/lai-suat-khcn?type=bang-lai-suat",
-   "update_reason": "VietinBank was last checked 20/11/2026; please re-check its rate sheet"
+   "product": "Tiết kiệm có kỳ hạn, lĩnh lãi cuối kỳ, khách hàng cá nhân (tại quầy). Biểu lãi suất giảm từ đầu tháng 11/2026."
   },
   {
    "code": "vpb",
@@ -406,7 +393,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-26",
-   "fetched_at": "2026-12-12T16:17+07:00",
+   "fetched_at": "2026-12-12T18:53+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-04",
@@ -8591,7 +8578,7 @@
    "bank": "eib",
    "channel": "counter",
    "term_months": 15,
-   "rate": 5.0,
+   "rate": 4.5,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8601,7 +8588,7 @@
    "bank": "eib",
    "channel": "counter",
    "term_months": 18,
-   "rate": 5.0,
+   "rate": 4.5,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8611,7 +8598,7 @@
    "bank": "eib",
    "channel": "counter",
    "term_months": 24,
-   "rate": 5.0,
+   "rate": 4.5,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8621,7 +8608,7 @@
    "bank": "eib",
    "channel": "counter",
    "term_months": 36,
-   "rate": 5.0,
+   "rate": 4.5,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8631,7 +8618,7 @@
    "bank": "eib",
    "channel": "counter",
    "term_months": 60,
-   "rate": 5.0,
+   "rate": 4.5,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8721,7 +8708,7 @@
    "bank": "eib",
    "channel": "online",
    "term_months": 15,
-   "rate": 5.2,
+   "rate": 4.7,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8731,7 +8718,7 @@
    "bank": "eib",
    "channel": "online",
    "term_months": 18,
-   "rate": 5.2,
+   "rate": 4.7,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8741,7 +8728,7 @@
    "bank": "eib",
    "channel": "online",
    "term_months": 24,
-   "rate": 5.2,
+   "rate": 4.7,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
@@ -8751,7 +8738,7 @@
    "bank": "eib",
    "channel": "online",
    "term_months": 36,
-   "rate": 5.2,
+   "rate": 4.7,
    "product": "",
    "min_amount": 0,
    "max_amount": null,
