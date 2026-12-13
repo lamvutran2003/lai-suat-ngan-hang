@@ -123,7 +123,7 @@ def test_mb_hand_entered_file_is_valid():
     assert not m.meta().get("update_needed")
     from scraper.manual import WATCHERS
     assert "mb" not in WATCHERS                 # site blocks scripts: 14-day re-check instead
-    assert m.parse(m.fetch(None), today=date(2026, 12, 9))[0] and m.meta().get("update_needed")
+    assert m.parse(m.fetch(None), today=date(2026, 12, 28))[0] and m.meta().get("update_needed")   # 15 days after the last check
     assert all(a.CODE != "mb" for a in ADAPTERS)
 
 
@@ -134,9 +134,9 @@ def test_vib_hand_entered_file_is_valid():
     from scraper.manual import WATCHERS
     m = ManualBank(Path(__file__).resolve().parents[1] / "data" / "manual" / "vib.json")
     rates, as_of = m.parse(m.fetch(None), today=date(2026, 11, 24))
-    assert as_of == "2026-10-20" and len(rates) == 96 and m.NAME == "VIB"
+    assert as_of == "2026-12-10" and len(rates) == 96 and m.NAME == "VIB"   # online sheet of 10/12
     q = {(r.channel, r.term_months, r.min_amount): r.rate for r in rates}
-    assert q[("online", 12, 0)] == 7.0 and q[("online", 1, 300 * 10**6)] == 4.4 and q[("counter", 3, 3 * B)] == 4.45
+    assert q[("online", 12, 0)] == 6.5 and q[("online", 1, 300 * 10**6)] == 4.4 and q[("counter", 3, 3 * B)] == 4.45
     assert "vib" not in WATCHERS and not m.meta().get("update_needed")
     assert all(a.CODE != "vib" for a in ADAPTERS)
 
@@ -179,7 +179,7 @@ def test_saigonbank_pgbank_baoviet_hand_entered_files():
     from pathlib import Path
     from scraper.banks import ADAPTERS
     root = Path(__file__).resolve().parents[1] / "data" / "manual"
-    want = {"sgb": ("2026-10-23", 32, ("online", 13), 7.9), "pgb": ("2026-11-24", 28, ("online", 12), 7.0),
+    want = {"sgb": ("2026-10-23", 32, ("online", 13), 7.9), "pgb": ("2026-12-13", 28, ("online", 12), 7.0),
             "baoviet": (None, 34, ("counter", 12), 5.3)}
     for code, (as_of_want, n, key, rate) in want.items():
         m = ManualBank(root / f"{code}.json")
