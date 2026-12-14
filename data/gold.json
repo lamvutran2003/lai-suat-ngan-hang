@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:47+07:00",
+ "generated_at": "2026-12-14T10:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-14T09:07+07:00",
-   "fetched_at": "2026-12-14T09:47+07:00",
+   "fetched_at": "2026-12-14T10:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -186,41 +186,41 @@
    "source_url": "https://baotinmanhhai.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-13T13:08+07:00",
-   "fetched_at": "2026-12-14T09:47+07:00",
+   "updated": "2026-12-14T10:40+07:00",
+   "fetched_at": "2026-12-14T10:47+07:00",
    "items": [
     {
      "name": "Kim Gia Bảo Gift 24K",
-     "buy": 137000000,
-     "sell": 141000000,
+     "buy": 136800000,
+     "sell": 140800000,
      "kind": null
     },
     {
      "name": "Kim Gia Bảo 24K",
-     "buy": 132000000,
-     "sell": 136000000,
+     "buy": 131800000,
+     "sell": 135800000,
      "kind": "ring"
     },
     {
      "name": "Vàng trang sức 24K (999.9)",
-     "buy": 130000000,
-     "sell": 135000000,
+     "buy": 129800000,
+     "sell": 134800000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng trang sức 24K 999",
-     "buy": 129900000,
-     "sell": 134900000,
+     "buy": 129700000,
+     "sell": 134700000,
      "kind": null
     }
    ]
   }
  ],
  "world": {
-  "usd_oz": 3718.39,
+  "usd_oz": 3707.31,
   "usd_vnd": 26240.0,
-  "vnd_luong": 117636227,
-  "updated": "2026-12-14T02:47:30Z",
+  "vnd_luong": 117285702,
+  "updated": "2026-12-14T03:46:59Z",
   "fx_updated": "2026-12-14T07:53:23+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
