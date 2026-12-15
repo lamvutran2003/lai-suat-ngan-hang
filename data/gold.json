@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:47+07:00",
+ "generated_at": "2026-12-16T05:19+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-15T10:51+07:00",
-   "fetched_at": "2026-12-15T21:47+07:00",
+   "fetched_at": "2026-12-16T05:19+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -124,8 +124,9 @@
    "code": "pq",
    "name": "Phú Quý",
    "source_url": "https://phuquygroup.vn/",
-   "status": "ok",
-   "stale": false,
+   "status": "error",
+   "error": "ConnectionError: HTTPSConnectionPool(host='phuquygroup.vn', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='phuquygroup.vn', port=443): Read timed out. (read timeout=30)\"))",
+   "stale": true,
    "updated": "2026-12-15T18:21+07:00",
    "fetched_at": "2026-12-15T21:47+07:00",
    "items": [
@@ -217,11 +218,11 @@
   }
  ],
  "world": {
-  "usd_oz": 3679.43,
+  "usd_oz": 3703.47,
   "usd_vnd": 26240.0,
-  "vnd_luong": 116403677,
-  "updated": "2026-12-15T14:47:03Z",
-  "fx_updated": "2026-12-15T16:16:52+07:00",
+  "vnd_luong": 117164215,
+  "updated": "2026-12-15T22:21:34Z",
+  "fx_updated": "2026-12-15T23:00:00+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
   "stale": false
