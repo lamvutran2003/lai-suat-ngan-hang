@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:47+07:00",
+ "generated_at": "2026-12-18T17:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -7,115 +7,115 @@
    "source_url": "https://www.pnj.com.vn/site/gia-vang",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-18T14:56+07:00",
-   "fetched_at": "2026-12-18T16:47+07:00",
+   "updated": "2026-12-18T17:33+07:00",
+   "fetched_at": "2026-12-18T17:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
-     "buy": 132000000,
-     "sell": 136000000,
+     "buy": 131500000,
+     "sell": 135500000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn Trơn PNJ 999.9",
-     "buy": 126500000,
-     "sell": 131000000,
+     "buy": 125500000,
+     "sell": 130000000,
      "kind": "ring"
     },
     {
      "name": "Vàng Kim Bảo 999.9",
-     "buy": 126500000,
-     "sell": 131000000,
+     "buy": 125500000,
+     "sell": 130000000,
      "kind": null
     },
     {
      "name": "Vàng Phúc Lộc Tài 999.9",
-     "buy": 126500000,
-     "sell": 131000000,
+     "buy": 125500000,
+     "sell": 130000000,
      "kind": null
     },
     {
      "name": "Vàng PNJ - Phượng Hoàng",
-     "buy": 126500000,
-     "sell": 131000000,
+     "buy": 125500000,
+     "sell": 130000000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 999.9",
-     "buy": 125500000,
-     "sell": 130000000,
+     "buy": 124500000,
+     "sell": 129000000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng nữ trang 999",
-     "buy": 125370000,
-     "sell": 129870000,
+     "buy": 124370000,
+     "sell": 128870000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 9920",
-     "buy": 122760000,
-     "sell": 128960000,
+     "buy": 121770000,
+     "sell": 127970000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 99",
-     "buy": 122500000,
-     "sell": 128700000,
+     "buy": 121510000,
+     "sell": 127710000,
      "kind": null
     },
     {
      "name": "Vàng 916 (22K)",
-     "buy": 112880000,
-     "sell": 119080000,
+     "buy": 111960000,
+     "sell": 118160000,
      "kind": null
     },
     {
      "name": "Vàng 750 (18K)",
-     "buy": 91300000,
-     "sell": 97500000,
+     "buy": 90550000,
+     "sell": 96750000,
      "kind": null
     },
     {
      "name": "Vàng 680 (16.3K)",
-     "buy": 82200000,
-     "sell": 88400000,
+     "buy": 81520000,
+     "sell": 87720000,
      "kind": null
     },
     {
      "name": "Vàng 650 (15.6K)",
-     "buy": 78300000,
-     "sell": 84500000,
+     "buy": 77650000,
+     "sell": 83850000,
      "kind": null
     },
     {
      "name": "Vàng 610 (14.6K)",
-     "buy": 73100000,
-     "sell": 79300000,
+     "buy": 72490000,
+     "sell": 78690000,
      "kind": null
     },
     {
      "name": "Vàng 585 (14K)",
-     "buy": 69850000,
-     "sell": 76050000,
+     "buy": 69270000,
+     "sell": 75470000,
      "kind": null
     },
     {
      "name": "Vàng 416 (10K)",
-     "buy": 47880000,
-     "sell": 54080000,
+     "buy": 47460000,
+     "sell": 53660000,
      "kind": null
     },
     {
      "name": "Vàng 375 (9K)",
-     "buy": 42550000,
-     "sell": 48750000,
+     "buy": 42180000,
+     "sell": 48380000,
      "kind": null
     },
     {
      "name": "Vàng 333 (8K)",
-     "buy": 37090000,
-     "sell": 43290000,
+     "buy": 36760000,
+     "sell": 42960000,
      "kind": null
     }
    ]
@@ -126,31 +126,31 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-18T16:36+07:00",
-   "fetched_at": "2026-12-18T16:47+07:00",
+   "updated": "2026-12-18T17:30+07:00",
+   "fetched_at": "2026-12-18T17:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 131500000,
-     "sell": 136000000,
+     "buy": 131000000,
+     "sell": 135500000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn tròn Phú Quý 999.9",
-     "buy": 131500000,
-     "sell": 135000000,
+     "buy": 131000000,
+     "sell": 134500000,
      "kind": "ring"
     },
     {
      "name": "Phú Quý 1 Lượng 999.9",
-     "buy": 131500000,
-     "sell": 135000000,
+     "buy": 131000000,
+     "sell": 134500000,
      "kind": null
     },
     {
      "name": "Phú quý 1 lượng 99.9",
-     "buy": 131400000,
-     "sell": 134900000,
+     "buy": 130900000,
+     "sell": 134400000,
      "kind": null
     },
     {
@@ -184,7 +184,7 @@
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='baotinmanhhai.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='baotinmanhhai.vn', port=443) at 0x7f8501daf740>, 'Connection to baotinmanhhai.vn timed out. (connect timeout=30)'))",
+   "error": "ParseError: Kim Gia Bảo 24K: 130500 đồng/lượng looks wrong",
    "stale": true,
    "updated": "2026-12-15T19:50+07:00",
    "fetched_at": "2026-12-15T20:47+07:00",
@@ -217,10 +217,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3650.7,
+  "usd_oz": 3647.18,
   "usd_vnd": 26250.0,
-  "vnd_luong": 115538780,
-  "updated": "2026-12-18T09:49:39Z",
+  "vnd_luong": 115427377,
+  "updated": "2026-12-18T10:47:09Z",
   "fx_updated": "2026-12-18T16:02:29+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
