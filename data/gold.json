@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:47+07:00",
+ "generated_at": "2026-12-18T10:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-18T08:40+07:00",
-   "fetched_at": "2026-12-18T09:47+07:00",
+   "fetched_at": "2026-12-18T10:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,31 +126,31 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-18T09:45+07:00",
-   "fetched_at": "2026-12-18T09:47+07:00",
+   "updated": "2026-12-18T10:24+07:00",
+   "fetched_at": "2026-12-18T10:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 132000000,
+     "buy": 131500000,
      "sell": 136000000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn tròn Phú Quý 999.9",
-     "buy": 132000000,
-     "sell": 135500000,
+     "buy": 131500000,
+     "sell": 135000000,
      "kind": "ring"
     },
     {
      "name": "Phú Quý 1 Lượng 999.9",
-     "buy": 132000000,
-     "sell": 135500000,
+     "buy": 131500000,
+     "sell": 135000000,
      "kind": null
     },
     {
      "name": "Phú quý 1 lượng 99.9",
-     "buy": 131900000,
-     "sell": 135400000,
+     "buy": 131400000,
+     "sell": 134900000,
      "kind": null
     },
     {
@@ -184,7 +184,7 @@
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
    "status": "error",
-   "error": "ParseError: Kim Gia Bảo 24K: 131500 đồng/lượng looks wrong",
+   "error": "ParseError: Kim Gia Bảo 24K: 130500 đồng/lượng looks wrong",
    "stale": true,
    "updated": "2026-12-15T19:50+07:00",
    "fetched_at": "2026-12-15T20:47+07:00",
@@ -217,10 +217,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3676.86,
+  "usd_oz": 3677.81,
   "usd_vnd": 26230.0,
-  "vnd_luong": 116278047,
-  "updated": "2026-12-18T02:47:08Z",
+  "vnd_luong": 116308088,
+  "updated": "2026-12-18T03:47:08Z",
   "fx_updated": "2026-12-18T09:42:13+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
