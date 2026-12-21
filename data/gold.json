@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:23+07:00",
+ "generated_at": "2026-12-21T09:24+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -7,8 +7,8 @@
    "source_url": "https://www.pnj.com.vn/site/gia-vang",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-19T07:58+07:00",
-   "fetched_at": "2026-12-20T22:23+07:00",
+   "updated": "2026-12-21T08:57+07:00",
+   "fetched_at": "2026-12-21T09:24+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -18,104 +18,104 @@
     },
     {
      "name": "Nhẫn Trơn PNJ 999.9",
-     "buy": 125500000,
-     "sell": 130000000,
+     "buy": 127500000,
+     "sell": 132000000,
      "kind": "ring"
     },
     {
      "name": "Vàng Kim Bảo 999.9",
-     "buy": 125500000,
-     "sell": 130000000,
+     "buy": 127500000,
+     "sell": 132000000,
      "kind": null
     },
     {
      "name": "Vàng Phúc Lộc Tài 999.9",
-     "buy": 125500000,
-     "sell": 130000000,
+     "buy": 127500000,
+     "sell": 132000000,
      "kind": null
     },
     {
      "name": "Vàng PNJ - Phượng Hoàng",
-     "buy": 125500000,
-     "sell": 130000000,
+     "buy": 127500000,
+     "sell": 132000000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 999.9",
-     "buy": 124500000,
-     "sell": 129000000,
+     "buy": 126000000,
+     "sell": 130500000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng nữ trang 999",
-     "buy": 124370000,
-     "sell": 128870000,
+     "buy": 125870000,
+     "sell": 130370000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 9920",
-     "buy": 121770000,
-     "sell": 127970000,
+     "buy": 123260000,
+     "sell": 129460000,
      "kind": null
     },
     {
      "name": "Vàng nữ trang 99",
-     "buy": 121510000,
-     "sell": 127710000,
+     "buy": 123000000,
+     "sell": 129200000,
      "kind": null
     },
     {
      "name": "Vàng 916 (22K)",
-     "buy": 111960000,
-     "sell": 118160000,
+     "buy": 113340000,
+     "sell": 119540000,
      "kind": null
     },
     {
      "name": "Vàng 750 (18K)",
-     "buy": 90550000,
-     "sell": 96750000,
+     "buy": 91680000,
+     "sell": 97880000,
      "kind": null
     },
     {
      "name": "Vàng 680 (16.3K)",
-     "buy": 81520000,
-     "sell": 87720000,
+     "buy": 82540000,
+     "sell": 88740000,
      "kind": null
     },
     {
      "name": "Vàng 650 (15.6K)",
-     "buy": 77650000,
-     "sell": 83850000,
+     "buy": 78630000,
+     "sell": 84830000,
      "kind": null
     },
     {
      "name": "Vàng 610 (14.6K)",
-     "buy": 72490000,
-     "sell": 78690000,
+     "buy": 73410000,
+     "sell": 79610000,
      "kind": null
     },
     {
      "name": "Vàng 585 (14K)",
-     "buy": 69270000,
-     "sell": 75470000,
+     "buy": 70140000,
+     "sell": 76340000,
      "kind": null
     },
     {
      "name": "Vàng 416 (10K)",
-     "buy": 47460000,
-     "sell": 53660000,
+     "buy": 48090000,
+     "sell": 54290000,
      "kind": null
     },
     {
      "name": "Vàng 375 (9K)",
-     "buy": 42180000,
-     "sell": 48380000,
+     "buy": 42740000,
+     "sell": 48940000,
      "kind": null
     },
     {
      "name": "Vàng 333 (8K)",
-     "buy": 36760000,
-     "sell": 42960000,
+     "buy": 37260000,
+     "sell": 43460000,
      "kind": null
     }
    ]
@@ -126,12 +126,12 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-20T10:45+07:00",
-   "fetched_at": "2026-12-20T22:23+07:00",
+   "updated": "2026-12-21T09:19+07:00",
+   "fetched_at": "2026-12-21T09:24+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 131000000,
+     "buy": 131500000,
      "sell": 135500000,
      "kind": "sjc"
     },
@@ -184,7 +184,7 @@
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
    "status": "error",
-   "error": "ParseError: Kim Gia Bảo 24K: 130500 đồng/lượng looks wrong",
+   "error": "ParseError: Kim Gia Bảo 24K: 130600 đồng/lượng looks wrong",
    "stale": true,
    "updated": "2026-12-15T19:50+07:00",
    "fetched_at": "2026-12-15T20:47+07:00",
@@ -217,11 +217,11 @@
   }
  ],
  "world": {
-  "usd_oz": 3657.75,
-  "usd_vnd": 26250.0,
-  "vnd_luong": 115761903,
-  "updated": "2026-12-20T15:23:31Z",
-  "fx_updated": "2026-12-19T23:00:00+07:00",
+  "usd_oz": 3660.49,
+  "usd_vnd": 26260.0,
+  "vnd_luong": 115892752,
+  "updated": "2026-12-21T02:24:02Z",
+  "fx_updated": "2026-12-21T08:01:02+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
   "stale": false
