@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:47+07:00",
+ "generated_at": "2026-12-21T20:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-21T14:54+07:00",
-   "fetched_at": "2026-12-21T19:47+07:00",
+   "fetched_at": "2026-12-21T20:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -127,7 +127,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-21T18:12+07:00",
-   "fetched_at": "2026-12-21T19:47+07:00",
+   "fetched_at": "2026-12-21T20:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -184,7 +184,7 @@
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='baotinmanhhai.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='baotinmanhhai.vn', port=443) at 0x7f09759af560>, 'Connection to baotinmanhhai.vn timed out. (connect timeout=30)'))",
+   "error": "ParseError: Kim Gia Bảo 24K: 130600 đồng/lượng looks wrong",
    "stale": true,
    "updated": "2026-12-15T19:50+07:00",
    "fetched_at": "2026-12-15T20:47+07:00",
@@ -217,10 +217,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3635.89,
+  "usd_oz": 3627.75,
   "usd_vnd": 26340.0,
-  "vnd_luong": 115464591,
-  "updated": "2026-12-21T12:49:34Z",
+  "vnd_luong": 115206094,
+  "updated": "2026-12-21T13:47:34Z",
   "fx_updated": "2026-12-21T17:29:16+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
