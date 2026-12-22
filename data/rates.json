@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:52+07:00",
+ "generated_at": "2026-12-22T16:17+07:00",
  "banks": [
   {
    "code": "vcb",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-22",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 16
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 29
   },
   {
@@ -28,7 +28,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 16
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 37
   },
   {
@@ -48,7 +48,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 12
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 102
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-06",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 72
   },
   {
@@ -78,7 +78,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-03",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 171
   },
   {
@@ -88,7 +88,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-17",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 42
   },
   {
@@ -98,7 +98,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 17
   },
   {
@@ -108,7 +108,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 54
   },
   {
@@ -118,7 +118,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-03",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34
   },
   {
@@ -128,7 +128,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-12",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 37
   },
   {
@@ -136,7 +136,7 @@
    "name": "VietBank",
    "source_url": "https://www.vietbank.com.vn/lai-suat",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x7f06c42070e0>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x7f643a18f170>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
    "stale": true,
    "as_of": "2026-10-19",
    "fetched_at": "2026-12-12T09:34+07:00",
@@ -149,7 +149,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-21",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34
   },
   {
@@ -159,7 +159,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -173,7 +173,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 33,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -188,7 +188,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 17,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -202,12 +202,13 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 29,
    "manual": true,
    "checked_at": "2026-12-12",
    "document_url": "https://media.eximbank.com.vn/exim/files/TB%20LSHD%20VND%20KHBL%20hieu%20luc%20tu%20ngay%2010122026.pdf",
-   "product": "Tại quầy: Tiết kiệm, tiền gửi cá nhân (mục A.1). Online: Tiền gửi Online trên EDigi, ngày thường thứ 2–6, khách hàng chưa phân hạng (mục A.6; cuối tuần lãi cao hơn)."
+   "product": "Tại quầy: Tiết kiệm, tiền gửi cá nhân (mục A.1). Online: Tiền gửi Online trên EDigi, ngày thường thứ 2–6, khách hàng chưa phân hạng (mục A.6; cuối tuần lãi cao hơn).",
+   "watch_error": "ParseError: no rate-sheet PDF matching 'media\\\\.eximbank\\\\.com\\\\.vn/exim/files/(TB[ %20]+LSHD[ %20]+VND[ %20]+KHBL[^\\\\\"\\\\\\\\<]*?\\\\.pdf)' on https://eximbank.com.vn/lai-suat-tiet-kiem"
   },
   {
    "code": "hdb",
@@ -216,7 +217,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -230,7 +231,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 76,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -244,7 +245,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 14,
    "manual": true,
    "checked_at": "2026-12-04",
@@ -262,7 +263,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -276,7 +277,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 38,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -291,7 +292,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-13",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 28,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -305,7 +306,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-23",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 32,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -319,7 +320,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 51,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -333,7 +334,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 85,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -347,7 +348,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 96,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -361,7 +362,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 16,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -375,7 +376,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-26",
-   "fetched_at": "2026-12-22T15:52+07:00",
+   "fetched_at": "2026-12-22T16:17+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-04",
