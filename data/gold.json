@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:47+07:00",
+ "generated_at": "2026-12-24T14:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-24T13:12+07:00",
-   "fetched_at": "2026-12-24T13:47+07:00",
+   "fetched_at": "2026-12-24T14:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,55 +126,55 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-24T13:41+07:00",
-   "fetched_at": "2026-12-24T13:47+07:00",
+   "updated": "2026-12-24T14:42+07:00",
+   "fetched_at": "2026-12-24T14:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 130500000,
-     "sell": 135100000,
+     "buy": 131000000,
+     "sell": 135500000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn tròn Phú Quý 999.9",
-     "buy": 130500000,
-     "sell": 134000000,
+     "buy": 131000000,
+     "sell": 134500000,
      "kind": "ring"
     },
     {
      "name": "Phú Quý 1 Lượng 999.9",
-     "buy": 130500000,
-     "sell": 134000000,
+     "buy": 131000000,
+     "sell": 134500000,
      "kind": null
     },
     {
      "name": "Phú quý 1 lượng 99.9",
-     "buy": 130400000,
-     "sell": 133900000,
+     "buy": 130900000,
+     "sell": 134400000,
      "kind": null
     },
     {
      "name": "Vàng trang sức 999.9",
-     "buy": 127000000,
-     "sell": 132000000,
+     "buy": 127500000,
+     "sell": 132500000,
      "kind": "jewelry"
     },
     {
      "name": "Vàng trang sức 999",
-     "buy": 126900000,
-     "sell": 131900000,
+     "buy": 127400000,
+     "sell": 132400000,
      "kind": null
     },
     {
      "name": "Vàng trang sức 99",
-     "buy": 125730000,
-     "sell": 130680000,
+     "buy": 126225000,
+     "sell": 131175000,
      "kind": null
     },
     {
      "name": "Vàng trang sức 98",
-     "buy": 124460000,
-     "sell": 129360000,
+     "buy": 124950000,
+     "sell": 129850000,
      "kind": null
     }
    ]
@@ -217,11 +217,11 @@
   }
  ],
  "world": {
-  "usd_oz": 3655.9,
-  "usd_vnd": 26190.0,
-  "vnd_luong": 115438885,
-  "updated": "2026-12-24T06:47:09Z",
-  "fx_updated": "2026-12-24T09:10:53+07:00",
+  "usd_oz": 3654.61,
+  "usd_vnd": 26150.0,
+  "vnd_luong": 115221911,
+  "updated": "2026-12-24T07:47:10Z",
+  "fx_updated": "2026-12-24T14:12:07+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
   "stale": false
