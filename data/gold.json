@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:47+07:00",
+ "generated_at": "2026-12-24T11:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-24T09:58+07:00",
-   "fetched_at": "2026-12-24T10:47+07:00",
+   "fetched_at": "2026-12-24T11:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,31 +126,31 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-24T10:33+07:00",
-   "fetched_at": "2026-12-24T10:47+07:00",
+   "updated": "2026-12-24T11:45+07:00",
+   "fetched_at": "2026-12-24T11:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
-     "buy": 130200000,
-     "sell": 134500000,
+     "buy": 130500000,
+     "sell": 135100000,
      "kind": "sjc"
     },
     {
      "name": "Nhẫn tròn Phú Quý 999.9",
-     "buy": 130200000,
-     "sell": 133700000,
+     "buy": 130500000,
+     "sell": 134000000,
      "kind": "ring"
     },
     {
      "name": "Phú Quý 1 Lượng 999.9",
-     "buy": 130200000,
-     "sell": 133700000,
+     "buy": 130500000,
+     "sell": 134000000,
      "kind": null
     },
     {
      "name": "Phú quý 1 lượng 99.9",
-     "buy": 130100000,
-     "sell": 133600000,
+     "buy": 130400000,
+     "sell": 133900000,
      "kind": null
     },
     {
@@ -184,7 +184,7 @@
    "name": "Bảo Tín Mạnh Hải",
    "source_url": "https://baotinmanhhai.vn/",
    "status": "error",
-   "error": "ParseError: Kim Gia Bảo 24K: 130000 đồng/lượng looks wrong",
+   "error": "ParseError: Kim Gia Bảo 24K: 130200 đồng/lượng looks wrong",
    "stale": true,
    "updated": "2026-12-15T19:50+07:00",
    "fetched_at": "2026-12-15T20:47+07:00",
@@ -217,10 +217,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3634.65,
+  "usd_oz": 3638.4,
   "usd_vnd": 26190.0,
-  "vnd_luong": 114767894,
-  "updated": "2026-12-24T03:47:39Z",
+  "vnd_luong": 114886304,
+  "updated": "2026-12-24T04:47:09Z",
   "fx_updated": "2026-12-24T09:10:53+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
