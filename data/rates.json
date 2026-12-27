@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:17+07:00",
+ "generated_at": "2026-12-27T23:20+07:00",
  "banks": [
   {
    "code": "vcb",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-27",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 16
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 29
   },
   {
@@ -28,7 +28,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 16
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 37
   },
   {
@@ -48,7 +48,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 12
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 102
   },
   {
@@ -68,7 +68,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-06",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 72
   },
   {
@@ -78,7 +78,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-03",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 171
   },
   {
@@ -88,15 +88,16 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-17",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 42
   },
   {
    "code": "bab",
    "name": "Bac A Bank",
    "source_url": "https://www.baca-bank.vn/SitePages/website/lai-xuat.aspx?ac=L%25u00e3i%252520su%25u1ea5t&s=LX",
-   "status": "ok",
-   "stale": false,
+   "status": "error",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.baca-bank.vn', port=443): Max retries exceeded with url: /SitePages/website/lai-xuat.aspx?ac=L%25u00e3i%252520su%25u1ea5t&s=LX (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+   "stale": true,
    "as_of": null,
    "fetched_at": "2026-12-27T16:17+07:00",
    "count": 17
@@ -108,7 +109,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-02",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 54
   },
   {
@@ -118,7 +119,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-03",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34
   },
   {
@@ -128,7 +129,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-12",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 37
   },
   {
@@ -136,7 +137,7 @@
    "name": "VietBank",
    "source_url": "https://www.vietbank.com.vn/lai-suat",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x7f215d993230>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vietbank.com.vn', port=443): Max retries exceeded with url: /lai-suat (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vietbank.com.vn', port=443) at 0x7fb206027da0>, 'Connection to www.vietbank.com.vn timed out. (connect timeout=30)'))",
    "stale": true,
    "as_of": "2026-10-19",
    "fetched_at": "2026-12-12T09:34+07:00",
@@ -149,7 +150,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-21",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34
   },
   {
@@ -159,7 +160,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -173,7 +174,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 33,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -182,7 +183,7 @@
    "update_needed": true,
    "latest_document": "https://bvbank.net.vn/",
    "update_reason": "BVBank was last checked 12/12/2026; please re-check its rate sheet",
-   "watch_error": "ConnectionError: HTTPSConnectionPool(host='bvbank.net.vn', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by pe"
+   "watch_error": "ConnectTimeout: HTTPSConnectionPool(host='bvbank.net.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='bvbank.net.vn', port=443) at 0x7fb205d51580>"
   },
   {
    "code": "cake",
@@ -191,7 +192,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 17,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -205,7 +206,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 29,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -219,7 +220,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -233,7 +234,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-21",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 76,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -247,7 +248,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 14,
    "manual": true,
    "checked_at": "2026-12-04",
@@ -265,7 +266,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-11-24",
@@ -279,7 +280,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-19",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 38,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -294,7 +295,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-13",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 28,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -308,7 +309,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-23",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 32,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -325,7 +326,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-10-20",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 51,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -342,7 +343,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 85,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -356,7 +357,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-12-10",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 96,
    "manual": true,
    "checked_at": "2026-12-13",
@@ -370,7 +371,7 @@
    "status": "ok",
    "stale": false,
    "as_of": null,
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 16,
    "manual": true,
    "checked_at": "2026-12-12",
@@ -387,7 +388,7 @@
    "status": "ok",
    "stale": false,
    "as_of": "2026-11-26",
-   "fetched_at": "2026-12-27T16:17+07:00",
+   "fetched_at": "2026-12-27T23:20+07:00",
    "count": 34,
    "manual": true,
    "checked_at": "2026-12-04",
