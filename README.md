@@ -46,7 +46,7 @@ tests/                parser tests against saved copies of each bank's page
 | Cake by VPBank | **Hand-entered** (`data/manual/cake.json`), site blocks GitHub; 14-day re-check | | ✓ | |
 | HDBank | **Hand-entered** (`data/manual/hdb.json`), PDF list loads encrypted; 14-day re-check | ✓ | ✓ | |
 | ABBank | rate index → current dated page (counter + online tables) | ✓ | ✓ | |
-| VietBank | one HTML page (standard savings + "Tiền gửi Online") | ✓ | ✓ | |
+| VietBank | **Hand-entered** since 28/12/2026 (`data/manual/vbb.json`): the site refuses servers outside Vietnam since 12/12, GitHub included. Read vietbank.com.vn/lai-suat in a browser: table "1. Tiết kiệm có kỳ hạn" (VND, 2nd column) and "6. Tiền gửi Online". The old adapter `scraper/banks/vbb.py` and its fixture stay for when the site opens again; 14-day re-check | ✓ | ✓ | |
 | Eximbank | **Hand-entered**; watcher reads the PDF name on its rate page | ✓ | ✓ (weekday) | |
 | BVBank | **Hand-entered**; site added bot protection (11/2026), so the watcher usually fails and a 14-day re-check reminder takes over | ✓ | ✓ | |
 | MB | **Hand-entered** (`data/manual/mb.json`); site blocks all automated access (Akamai), so no watcher, 14-day re-check. Read the sheet in a browser: Hỗ trợ → Biểu lãi suất → Lãi suất huy động (counter = section I, online = section IV "Tiền gửi số truyền thống", Mass) | ✓ | ✓ | |

@@ -1,10 +1,10 @@
 {
   "name": "HDBank",
   "source_url": "https://hdbank.com.vn/vi/personal/cong-cu/interest-rate",
-  "document_url": "https://cdn.hdbank.com.vn/hdbank-file/document/20261004BIEULAISUATTIENGUIKHACHHANGCANHANKHCN_1795773737647.pdf",
-  "as_of": "2026-10-19",
-  "checked_at": "2026-12-13",
-  "product": "Tiết kiệm có kỳ hạn thông thường (tại quầy) và Tiết kiệm Online VNĐ, lĩnh lãi cuối kỳ. Không gồm mức 7,20% (12 tháng) và 7,60% (13 tháng) chỉ áp dụng cho khoản từ 500 tỷ đồng.",
+  "document_url": "https://cdn.hdbank.com.vn/hdbank-file/document/20261216BIEULAISUATTIENGUIKHACHHANGCANHANKHCNWEBSITE_1797334403276.pdf",
+  "as_of": "2026-12-16",
+  "checked_at": "2026-12-28",
+  "product": "Tiết kiệm có kỳ hạn thông thường (tại quầy) và Tiết kiệm Online VNĐ, lĩnh lãi cuối kỳ. Không gồm mức 7,20% (12 tháng) và 7,10% (13 tháng) chỉ áp dụng cho khoản từ 500 tỷ đồng.",
   "counter": [
     {
       "rates": {
@@ -13,18 +13,18 @@
         "3": 3.6,
         "4": 3.6,
         "5": 3.6,
-        "6": 4.9,
-        "7": 4.7,
-        "8": 4.7,
-        "9": 4.7,
-        "10": 4.7,
-        "11": 4.7,
-        "12": 5.2,
-        "13": 5.4,
-        "15": 5.4,
-        "18": 5.5,
-        "24": 4.9,
-        "36": 4.9
+        "6": 4.4,
+        "7": 4.2,
+        "8": 4.2,
+        "9": 4.2,
+        "10": 4.2,
+        "11": 4.2,
+        "12": 4.7,
+        "13": 4.9,
+        "15": 4.9,
+        "18": 5.0,
+        "24": 4.4,
+        "36": 4.4
       }
     }
   ],
@@ -36,18 +36,18 @@
         "3": 4.3,
         "4": 4.3,
         "5": 4.3,
-        "6": 5.0,
-        "7": 4.8,
-        "8": 4.8,
-        "9": 4.8,
-        "10": 4.8,
-        "11": 4.8,
-        "12": 5.3,
-        "13": 5.5,
-        "15": 5.5,
-        "18": 5.6,
-        "24": 5.0,
-        "36": 5.0
+        "6": 4.5,
+        "7": 4.3,
+        "8": 4.3,
+        "9": 4.3,
+        "10": 4.3,
+        "11": 4.3,
+        "12": 4.8,
+        "13": 5.0,
+        "15": 5.0,
+        "18": 5.1,
+        "24": 4.5,
+        "36": 4.5
       }
     }
   ]

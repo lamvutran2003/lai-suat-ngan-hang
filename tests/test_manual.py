@@ -1,6 +1,6 @@
 """Hand-entered banks: validation, the 'new sheet published' flag and the re-check reminder."""
 import json
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 
@@ -105,7 +105,7 @@ def test_mbv_hand_entered_file_is_valid():
     from scraper.banks import ADAPTERS
     m = ManualBank(Path(__file__).resolve().parents[1] / "data" / "manual" / "mbv.json")
     rates, as_of = m.parse(m.fetch(None), today=date(2026, 11, 20))
-    assert as_of == "2026-10-20" and len(rates) == 14
+    assert as_of == "2026-12-09" and len(rates) == 14   # post of 09/12/2026, same table as 20/10
     assert {r.channel for r in rates} == {"counter", "online"}
     assert not m.meta().get("update_needed")          # re-check due 14 days after 18/11
     assert all(a.CODE != "mbv" for a in ADAPTERS)     # not scraped and hand-entered at the same time
@@ -123,7 +123,8 @@ def test_mb_hand_entered_file_is_valid():
     assert not m.meta().get("update_needed")
     from scraper.manual import WATCHERS
     assert "mb" not in WATCHERS                 # site blocks scripts: 14-day re-check instead
-    assert m.parse(m.fetch(None), today=date(2026, 12, 28))[0] and m.meta().get("update_needed")   # 15 days after the last check
+    last = date.fromisoformat(m.meta()["checked_at"])
+    assert m.parse(m.fetch(None), today=last + timedelta(days=15))[0] and m.meta().get("update_needed")   # 15 days after the last check
     assert all(a.CODE != "mb" for a in ADAPTERS)
 
 
@@ -179,7 +180,7 @@ def test_saigonbank_pgbank_baoviet_hand_entered_files():
     from pathlib import Path
     from scraper.banks import ADAPTERS
     root = Path(__file__).resolve().parents[1] / "data" / "manual"
-    want = {"sgb": ("2026-10-23", 32, ("online", 13), 7.9), "pgb": ("2026-12-13", 28, ("online", 12), 7.0),
+    want = {"sgb": ("2026-10-23", 32, ("online", 13), 7.9), "pgb": ("2026-12-26", 28, ("online", 12), 6.5),
             "baoviet": (None, 34, ("counter", 12), 5.3)}
     for code, (as_of_want, n, key, rate) in want.items():
         m = ManualBank(root / f"{code}.json")

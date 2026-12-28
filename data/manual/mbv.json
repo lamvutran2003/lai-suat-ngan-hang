@@ -1,10 +1,10 @@
 {
   "name": "MBV",
-  "source_url": "https://www.mbv.com.vn/tin-tuc/bieu-lai-suat-20102026",
-  "document_url": "https://www.mbv.com.vn/tin-tuc/bieu-lai-suat-20102026",
-  "watch": "tin-tuc/bieu-lai-suat-20102026",
-  "as_of": "2026-10-20",
-  "checked_at": "2026-12-04",
+  "source_url": "https://www.mbv.com.vn/tin-tuc/bieu-lai-suat-09122026",
+  "document_url": "https://www.mbv.com.vn/tin-tuc/bieu-lai-suat-09122026",
+  "watch": "tin-tuc/bieu-lai-suat-09122026",
+  "as_of": "2026-12-09",
+  "checked_at": "2026-12-28",
   "product": "Khách hàng cá nhân, trả lãi cuối kỳ (tại quầy / online). Số liệu đọc tự động từ website MBV đến 18/11/2026; từ đó website không trả lời máy chủ GitHub nên nhập tay.",
   "counter": [
     {
