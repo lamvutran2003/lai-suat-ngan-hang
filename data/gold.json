@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:47+07:00",
+ "generated_at": "2026-12-30T15:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -8,7 +8,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2026-12-30T13:45+07:00",
-   "fetched_at": "2026-12-30T14:47+07:00",
+   "fetched_at": "2026-12-30T15:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -126,8 +126,8 @@
    "source_url": "https://phuquygroup.vn/",
    "status": "ok",
    "stale": false,
-   "updated": "2026-12-30T14:45+07:00",
-   "fetched_at": "2026-12-30T14:47+07:00",
+   "updated": "2026-12-30T15:42+07:00",
+   "fetched_at": "2026-12-30T15:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -217,10 +217,10 @@
   }
  ],
  "world": {
-  "usd_oz": 3558.07,
+  "usd_oz": 3555.8,
   "usd_vnd": 26160.0,
-  "vnd_luong": 112221111,
-  "updated": "2026-12-30T07:47:25Z",
+  "vnd_luong": 112149515,
+  "updated": "2026-12-30T08:47:25Z",
   "fx_updated": "2026-12-30T14:13:56+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
