@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:47+07:00",
+ "generated_at": "2027-01-02T12:47+07:00",
  "shops": [
   {
    "code": "pnj",
@@ -7,8 +7,8 @@
    "source_url": "https://www.pnj.com.vn/site/gia-vang",
    "status": "ok",
    "stale": false,
-   "updated": "2027-01-02T08:12+07:00",
-   "fetched_at": "2027-01-02T11:47+07:00",
+   "updated": "2027-01-02T12:25+07:00",
+   "fetched_at": "2027-01-02T12:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC 999.9",
@@ -36,7 +36,7 @@
     },
     {
      "name": "Vàng PNJ - Phượng Hoàng",
-     "buy": 126000000,
+     "buy": 128000000,
      "sell": 132500000,
      "kind": null
     },
@@ -127,7 +127,7 @@
    "status": "ok",
    "stale": false,
    "updated": "2027-01-01T08:51+07:00",
-   "fetched_at": "2027-01-02T11:47+07:00",
+   "fetched_at": "2027-01-02T12:47+07:00",
    "items": [
     {
      "name": "Vàng miếng SJC",
@@ -220,7 +220,7 @@
   "usd_oz": 3577.63,
   "usd_vnd": 26200.0,
   "vnd_luong": 113010561,
-  "updated": "2027-01-02T04:47:30Z",
+  "updated": "2027-01-02T05:47:30Z",
   "fx_updated": "2027-01-01T23:00:00+07:00",
   "source": "gold-api.com, tỷ giá USD bán ra Vietcombank",
   "status": "ok",
